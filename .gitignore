@@ -1,0 +1,24 @@
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/build/
+**/.vite/
+
+# Environment files (DO NOT COMMIT SECRETS)
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
+
+# Logs
+**/logs/
+**/*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
